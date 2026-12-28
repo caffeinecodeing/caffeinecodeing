@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-label="I like making technology feel less intimidating.">
+  <rect width="1200" height="180" rx="22" fill="#241C29"/>
+  <rect x="1" y="1" width="1198" height="178" rx="21" fill="none" stroke="#A97BF5" stroke-opacity="0.38"/>
+  <rect x="0" y="28" width="8" height="124" rx="4" fill="#A97BF5"/>
+  <text x="56" y="78" fill="#A97BF5" font-family="Poppins, Segoe UI, sans-serif" font-size="54" font-weight="600">“</text>
+  <text x="100" y="92" fill="#F4EDD7" font-family="Poppins, Segoe UI, sans-serif" font-size="32" font-weight="500">I like making technology feel less intimidating.</text>
+  <text x="100" y="136" fill="#B9AEB8" font-family="Poppins, Segoe UI, sans-serif" font-size="18">Crystal Rey</text>
+</svg>
