@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="220" viewBox="0 0 280 220" role="img" aria-label="Coffee cup illustration">
+  <rect width="280" height="220" rx="18" fill="#16111A"/>
+  <rect x="1" y="1" width="278" height="218" rx="17" fill="none" stroke="#A97BF5" stroke-opacity="0.38"/>
+  <circle cx="140" cy="108" r="78" fill="#A97BF5" fill-opacity="0.12"/>
+  <g fill="none" stroke="#C9A6FF" stroke-width="5" stroke-linecap="round">
+    <path d="M112 62c0-12 9-16 9-28"/>
+    <path d="M140 58c0-14 10-18 10-32"/>
+    <path d="M168 62c0-12 9-16 9-28"/>
+  </g>
+  <path d="M96 86h84c0 40-16 64-42 64s-42-24-42-64z" fill="#A97BF5"/>
+  <path d="M180 98h14c14 0 22 10 22 22s-8 22-22 22h-12" fill="none" stroke="#C9A6FF" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="138" cy="86" rx="42" ry="10" fill="#2A1D38"/>
+  <ellipse cx="138" cy="86" rx="30" ry="6" fill="#3A2440"/>
+  <path d="M88 162h100" stroke="#F4EDD7" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+  <text x="140" y="200" text-anchor="middle" fill="#C9A6FF" font-family="Poppins, Segoe UI, sans-serif" font-size="14" font-weight="500">coffee powered</text>
+</svg>

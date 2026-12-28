@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Impact: 1,700 plus employees, 13 plus offices, 13 solo automations, 57 plus hours saved, 74 plus departures, promoted twice">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241C29"/>
+      <stop offset="1" stop-color="#1E1722"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="430" rx="22" fill="#16111A"/>
+  <rect x="1" y="1" width="1198" height="428" rx="21" fill="none" stroke="#F4EDD7" stroke-opacity="0.10"/>
+
+  <!-- row 1 -->
+  <g font-family="Poppins, Segoe UI, sans-serif">
+    <g transform="translate(24 24)">
+      <rect width="368" height="180" rx="18" fill="url(#card)" stroke="#A97BF5" stroke-opacity="0.38"/>
+      <text x="28" y="78" fill="#A97BF5" font-size="52" font-weight="600">1,700+</text>
+      <text x="28" y="116" fill="#F4EDD7" font-size="20" font-weight="500">employees supported</text>
+      <text x="28" y="146" fill="#B9AEB8" font-size="15">Scaled IT from 900, across 3 regions</text>
+    </g>
+    <g transform="translate(416 24)">
+      <rect width="368" height="180" rx="18" fill="url(#card)" stroke="#A97BF5" stroke-opacity="0.38"/>
+      <text x="28" y="78" fill="#A97BF5" font-size="52" font-weight="600">13+</text>
+      <text x="28" y="116" fill="#F4EDD7" font-size="20" font-weight="500">offices opened</text>
+      <text x="28" y="146" fill="#B9AEB8" font-size="15">Including Madrid, Paris, Toronto, Chicago</text>
+    </g>
+    <g transform="translate(808 24)">
+      <rect width="368" height="180" rx="18" fill="url(#card)" stroke="#A97BF5" stroke-opacity="0.38"/>
+      <text x="28" y="78" fill="#A97BF5" font-size="52" font-weight="600">2×</text>
+      <text x="28" y="116" fill="#F4EDD7" font-size="20" font-weight="500">promoted into management</text>
+      <text x="28" y="146" fill="#B9AEB8" font-size="15">At monday.com</text>
+    </g>
+
+    <!-- row 2 -->
+    <g transform="translate(24 226)">
+      <rect width="368" height="180" rx="18" fill="url(#card)" stroke="#A97BF5" stroke-opacity="0.38"/>
+      <text x="28" y="78" fill="#A97BF5" font-size="52" font-weight="600">13</text>
+      <text x="28" y="116" fill="#F4EDD7" font-size="20" font-weight="500">solo automations</text>
+      <text x="28" y="146" fill="#B9AEB8" font-size="15">Built and shipped on my own</text>
+    </g>
+    <g transform="translate(416 226)">
+      <rect width="368" height="180" rx="18" fill="url(#card)" stroke="#A97BF5" stroke-opacity="0.38"/>
+      <text x="28" y="78" fill="#A97BF5" font-size="52" font-weight="600">57+</text>
+      <text x="28" y="116" fill="#F4EDD7" font-size="20" font-weight="500">hours saved</text>
+      <text x="28" y="146" fill="#B9AEB8" font-size="15">From those solo automations</text>
+    </g>
+    <g transform="translate(808 226)">
+      <rect width="368" height="180" rx="18" fill="url(#card)" stroke="#A97BF5" stroke-opacity="0.38"/>
+      <text x="28" y="78" fill="#A97BF5" font-size="52" font-weight="600">74+</text>
+      <text x="28" y="116" fill="#F4EDD7" font-size="20" font-weight="500">departures offboarded</text>
+      <text x="28" y="146" fill="#B9AEB8" font-size="15">Through automated offboarding</text>
+    </g>
+  </g>
+</svg>
