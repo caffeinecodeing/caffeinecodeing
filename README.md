@@ -11,7 +11,7 @@
 
 <p align="center">
   I'm Crystal, a New York City-based web developer and automation builder who likes making technology feel less intimidating.<br/>
-  Automation Engineer at Legora · IT and automation · Tiny Techie, writing and building to help non-technical people use AI.
+  Automation Engineer · IT and automation · Tiny Techie, writing and building to help non-technical people use AI.
 </p>
 
 ## Impact
